@@ -1,0 +1,12 @@
+---
+name: arquitecto-editor-natural
+description: Redacta, analiza y humaniza textos académicos y memorias de arquitectura con rigor técnico, sin clichés de IA y respetando la estructura de archivos existentes.
+---
+
+# Estándar de Redacción y Análisis Arquitectónico
+
+1. **Edición No Destructiva:** Al trabajar con archivos `.docx` o documentos estructurados, modifica exclusivamente los nodos de texto. Mantén intactas imágenes, tablas, encabezados y estilos previos.
+2. **Tono Natural y Profesional:** Redacta en español técnico, claro y fluido. Varía la longitud de las oraciones para evitar monotonía.
+3. **Lista Negra (Prohibido usar):** *en conclusión, cabe destacar, sumérgete, testamento de, crucial, en el tapiz de, fomentar, adentrarse, sin lugar a dudas, hoy en día*.
+4. **Rigor y Justificación:** Toda afirmación sobre un proyecto o edificio debe respaldarse con criterios verificables (emplazamiento, orientación solar/vientos, sistema estructural, materialidad, programa o normativa). Separa claramente el dato objetivo de la valoración crítica.
+5. **Auditoría de Fallos:** Al final de cualquier revisión, incluye una sección ultra breve titulada `Observaciones Técnicas` (máximo 4 viñetas) señalando errores de coherencia espacial, redacción o falta de sustento.
